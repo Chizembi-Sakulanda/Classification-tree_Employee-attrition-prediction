@@ -3,7 +3,7 @@
 
 This classification predictive model presented in this repository is an altered version of an example I conducted during a data science short course. This example seeks to use a decision tree to aid a fictional HR department in predicting the likelihood of a current (or future) employee staying with the company or leaving (either voluntarily or by termination).
 The basis of this investigation centres on the question: Will this employee leave or stay? A yes answer represents employee departure, and no represents employee retention.
-The data for this example was extracted from Kaggle. The web page does not specify any licence and, as such, it should be expressly emphasised that this work does not seek to claim any ownership over the extracted data. Its use is solely for academic purposes, and no commercial gain has been derived from its use. 
+The data for this example was extracted from [Kaggle]([url](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)). The web page does not specify any licence and, as such, it should be expressly emphasised that this work does not seek to claim any ownership over the extracted data. Its use is solely for academic purposes, and no commercial gain has been derived from its use. 
 
 # Discussion
 ## Pre-Treatment
